@@ -1,5 +1,8 @@
 # USB HUB
 
+A custom Designed USB HUB with Type C as a Upstream port & 4X USB A port as downstream tried to achieve max speed on USB 2.0 ( around 480MBps) Test still pending but the goal is to get the maximum speed which can replace my current USB hub and make a proper use of my USB C port on my laptop which works ideal most of the time. 
+The USB HUB core chip is SL2.1A (C6798314). 
+
 ## Bill of Materials (BOM)
 
 | Designator | Part Number | LCSC # | Type | Qty | Ext. Price (USD) | Description |
